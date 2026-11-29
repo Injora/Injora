@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/injora-injora-4b1554346/"><img src="assets/buttons/linkedin.svg" height="46" alt="LinkedIn"/></a>
-  <a href="https://injoradev.in"><img src="assets/buttons/portfolio.svg" height="46" alt="Portfolio"/></a>
-  <a href="mailto:injoraman@gmail.com"><img src="assets/buttons/email.svg" height="46" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/injora-injora-4b1554346/"><img src="assets/buttons/linkedin.svg?v=bleach" height="46" alt="LinkedIn"/></a>
+  <a href="https://injoradev.in"><img src="assets/buttons/portfolio.svg?v=bleach" height="46" alt="Portfolio"/></a>
+  <a href="mailto:injoraman@gmail.com"><img src="assets/buttons/email.svg?v=bleach" height="46" alt="Email"/></a>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 </p>
 
 <!-- ══════════════════════════ ABOUT ══════════════════════════ -->
-<p align="center"><img src="assets/sections/profile.svg" width="100%" alt=""/></p>
+<p align="center"><img src="assets/sections/profile.svg?v=bleach" width="100%" alt=""/></p>
 
 ```js
 const soulReaper = {
@@ -40,7 +40,7 @@ const soulReaper = {
 ```
 
 <!-- ══════════════════════════ STACK ══════════════════════════ -->
-<p align="center"><img src="assets/sections/arsenal.svg" width="100%" alt=""/></p>
+<p align="center"><img src="assets/sections/arsenal.svg?v=bleach" width="100%" alt=""/></p>
 
 <table align="center">
   <tr>
@@ -66,19 +66,19 @@ const soulReaper = {
 </table>
 
 <!-- ══════════════════════════ PROJECTS ══════════════════════════ -->
-<p align="center"><img src="assets/sections/releases.svg" width="100%" alt=""/></p>
+<p align="center"><img src="assets/sections/releases.svg?v=bleach" width="100%" alt=""/></p>
 
 <p align="center">
-  <a href="https://github.com/Injora/RecomOS"><img src="assets/cards/compass.svg" width="49%" alt="OpenSource Compass: finds open-source orgs that fit beginners. TypeScript, Prisma, PostgreSQL, GitHub API."/></a>
-  <a href="https://github.com/Injora/shuttle-tracker"><img src="assets/cards/shuttle.svg" width="49%" alt="Shuttle Tracker: live shuttle tracking for a college hostel network. React Native, Expo, Supabase, PostGIS."/></a>
-  <a href="https://github.com/nst-sdc/nst-funds"><img src="assets/cards/funds.svg" width="49%" alt="NST-Funds: fund request and expense tracking for college clubs. Go, Astro, TypeScript, PostgreSQL."/></a>
-  <a href="https://github.com/Injora/Seireitei"><img src="assets/cards/arena.svg" width="49%" alt="Bleach Battle Arena: two-player drafting and battle simulator. JavaScript, HTML, CSS, REST API."/></a>
+  <a href="https://github.com/Injora/RecomOS"><img src="assets/cards/compass.svg?v=bleach" width="49%" alt="OpenSource Compass: finds open-source orgs that fit beginners. TypeScript, Prisma, PostgreSQL, GitHub API."/></a>
+  <a href="https://github.com/Injora/shuttle-tracker"><img src="assets/cards/shuttle.svg?v=bleach" width="49%" alt="Shuttle Tracker: live shuttle tracking for a college hostel network. React Native, Expo, Supabase, PostGIS."/></a>
+  <a href="https://github.com/nst-sdc/nst-funds"><img src="assets/cards/funds.svg?v=bleach" width="49%" alt="NST-Funds: fund request and expense tracking for college clubs. Go, Astro, TypeScript, PostgreSQL."/></a>
+  <a href="https://github.com/Injora/Seireitei"><img src="assets/cards/arena.svg?v=bleach" width="49%" alt="Bleach Battle Arena: two-player drafting and battle simulator. JavaScript, HTML, CSS, REST API."/></a>
 </p>
 
 <p align="center"><sub>Click a card for the code. Try two of them live: <a href="https://recomos.onrender.com/">OpenSource Compass</a> and <a href="https://seireitei.injoradev.in/">Bleach Battle Arena</a>.</sub></p>
 
 <!-- ══════════════════════════ STATS ══════════════════════════ -->
-<p align="center"><img src="assets/sections/readings.svg" width="100%" alt=""/></p>
+<p align="center"><img src="assets/sections/readings.svg?v=bleach" width="100%" alt=""/></p>
 
 <p align="center">
   <img height="180" src="https://github-stats-extended.vercel.app/api?username=Injora&show_icons=true&custom_title=Reiatsu%20Stats&bg_color=0B0B0F&title_color=E21D35&text_color=F2F2F4&icon_color=B5122A&border_color=38252E&ring_color=B5122A" alt="GitHub stats"/>
@@ -90,18 +90,18 @@ const soulReaper = {
 </p>
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/Injora/Injora/output/activity-graph.svg" alt="Activity graph"/>
+  <img width="100%" src="https://raw.githubusercontent.com/Injora/Injora/output/activity-graph.svg?v=bleach" alt="Activity graph"/>
 </p>
 
 <!-- ══════════════════════════ GETSUGA ══════════════════════════ -->
-<p align="center"><img src="assets/sections/getsuga.svg" width="100%" alt=""/></p>
+<p align="center"><img src="assets/sections/getsuga.svg?v=bleach" width="100%" alt=""/></p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Injora/Injora/output/ichigo-getsuga.gif" width="100%" alt="Pixel-art Ichigo swings Zangetsu and fires Getsuga Tenshō, igniting the contribution graph orange"/>
 </p>
 
 <!-- ══════════════════════════ FOOTER ══════════════════════════ -->
-<p align="center"><img src="assets/quote.svg" width="100%" alt="“The code is my zanpakutō, and every commit sharpens the blade.”"/></p>
+<p align="center"><img src="assets/quote.svg?v=bleach" width="100%" alt="“The code is my zanpakutō, and every commit sharpens the blade.”"/></p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Injora/Injora/main/assets/blood-pool.svg" width="100%" alt="Blood pool bursting to the bass"/>
