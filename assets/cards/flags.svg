@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="290" viewBox="0 0 500 290" role="img" aria-label="flag-janitor, Solo build, demo video: Self-hosted Flagsmith plus an agent that walks every feature flag from creation through staged rollout to removal, then opens the cleanup PR itself so flags never pile up as debt.">
+<defs><linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FFFFFF"/><stop offset=".46" stop-color="#E9E6EC"/>
+  <stop offset=".54" stop-color="#ABA6B0"/><stop offset="1" stop-color="#F2F0F4"/></linearGradient><linearGradient id="drip" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#6E0B19"/><stop offset="1" stop-color="#B5122A"/></linearGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#140A0E"/><stop offset=".45" stop-color="#0B0B0F"/></linearGradient>
+  <clipPath id="c"><rect width="500" height="290" rx="8"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="500" height="290" fill="url(#bg)"/>
+  <text y="44" font-family="'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#B5122A" opacity=".16" text-anchor="middle"><tspan x="478" dy="0">1</tspan><tspan x="478" dy="15">1</tspan><tspan x="478" dy="15">0</tspan><tspan x="478" dy="15">1</tspan><tspan x="478" dy="15">1</tspan><tspan x="478" dy="15">0</tspan><tspan x="478" dy="15">1</tspan><tspan x="478" dy="15">0</tspan><tspan x="478" dy="15">1</tspan><tspan x="478" dy="15">1</tspan><tspan x="478" dy="15">0</tspan><tspan x="478" dy="15">1</tspan><tspan x="478" dy="15">0</tspan><tspan x="478" dy="15">0</tspan></text>
+  <rect width="500" height="4" fill="#B5122A"/>
+  <g fill="url(#drip)"><path d="M254.7,3 C258.1,6.8 257.0,8.1 257.0,11.6 A2.2,2.2 0 0 0 261.4,11.6 C261.4,8.1 260.4,6.8 263.8,3 Z"/><path d="M331.4,3 C335.0,6.2 334.0,6.5 334.0,10.0 A2.2,2.2 0 0 0 338.4,10.0 C338.4,6.5 337.3,6.2 340.9,3 Z"/><path d="M376.5,3 C380.9,6.0 380.2,5.8 380.2,9.3 A2.2,2.2 0 0 0 384.6,9.3 C384.6,5.8 383.9,6.0 388.3,3 Z"/><path d="M323.0,3 C326.4,6.6 325.3,7.6 325.3,11.1 A2.2,2.2 0 0 0 329.7,11.1 C329.7,7.6 328.6,6.6 331.9,3 Z"/><path d="M367.5,3 C371.2,5.5 370.3,4.5 370.3,8.0 A2.2,2.2 0 0 0 374.7,8.0 C374.7,4.5 373.7,5.5 377.5,3 Z"/><path d="M87.6,3 C90.8,8.8 89.7,14.0 89.7,17.5 A2.2,2.2 0 0 0 94.1,17.5 C94.1,14.0 92.9,8.8 96.1,3 Z"/><path d="M428.7,3 C433.2,6.1 432.5,6.1 432.5,9.6 A2.2,2.2 0 0 0 436.9,9.6 C436.9,6.1 436.2,6.1 440.8,3 Z"/></g>
+</g>
+<rect x=".5" y=".5" width="499" height="289" rx="8" fill="none" stroke="#38252E"/>
+<svg x="26" y="37" width="27.0" height="27" viewBox="0 0 32 32"><defs><linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF3048"/><stop offset="0.55" stop-color="#B5122A"/><stop offset="1" stop-color="#6E0B19"/></linearGradient></defs>
+<path d="M16 2l5 14-5 14-5-14z" fill="url(#r)"/>
+<path d="M16 7l2.2 9-2.2 9-2.2-9z" fill="#050507"/>
+</svg>
+<text x="56" y="58" font-family="'Helvetica Neue','Arial Black',Arial,sans-serif" font-weight="900" font-size="25" letter-spacing=".5" fill="url(#metal)">flag-janitor</text>
+<text x="30" y="86" font-family="'Helvetica Neue','Arial Black',Arial,sans-serif" font-weight="700" font-size="13" letter-spacing=".4" fill="#E21D35">Solo build, demo video</text>
+<text y="118" font-family="'Helvetica Neue','Arial Black',Arial,sans-serif" font-size="15" fill="#B8B6BE"><tspan x="30" dy="0">Self-hosted Flagsmith plus an agent that walks every</tspan><tspan x="30" dy="22">feature flag from creation through staged rollout to</tspan><tspan x="30" dy="22">removal, then opens the cleanup PR itself so flags never</tspan><tspan x="30" dy="22">pile up as debt.</tspan></text>
+<rect x="30" y="240" width="68.8" height="26" rx="3" fill="#1A0D11" stroke="#8F1628" stroke-width="1"/><text x="64.4" y="257.5" text-anchor="middle" font-family="'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#F2F2F4">Docker</text><rect x="106.8" y="240" width="68.8" height="26" rx="3" fill="#1A0D11" stroke="#8F1628" stroke-width="1"/><text x="141.2" y="257.5" text-anchor="middle" font-family="'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#F2F2F4">Python</text><rect x="183.6" y="240" width="76.6" height="26" rx="3" fill="#1A0D11" stroke="#8F1628" stroke-width="1"/><text x="221.9" y="257.5" text-anchor="middle" font-family="'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#F2F2F4">Node.js</text><rect x="268.2" y="240" width="45.4" height="26" rx="3" fill="#1A0D11" stroke="#8F1628" stroke-width="1"/><text x="290.9" y="257.5" text-anchor="middle" font-family="'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#F2F2F4">MCP</text>
+</svg>

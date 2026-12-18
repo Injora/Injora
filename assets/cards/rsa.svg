@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="290" viewBox="0 0 500 290" role="img" aria-label="hardened-rsa, Published on npm: RSA-4096 + AES-256-GCM hybrid encryption for Node with safe defaults and zero dependencies. Seal and open a message in one call; change a single byte and decryption refuses it.">
+<defs><linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FFFFFF"/><stop offset=".46" stop-color="#E9E6EC"/>
+  <stop offset=".54" stop-color="#ABA6B0"/><stop offset="1" stop-color="#F2F0F4"/></linearGradient><linearGradient id="drip" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#6E0B19"/><stop offset="1" stop-color="#B5122A"/></linearGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#140A0E"/><stop offset=".45" stop-color="#0B0B0F"/></linearGradient>
+  <clipPath id="c"><rect width="500" height="290" rx="8"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="500" height="290" fill="url(#bg)"/>
+  <text y="44" font-family="'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#B5122A" opacity=".16" text-anchor="middle"><tspan x="478" dy="0">0</tspan><tspan x="478" dy="15">0</tspan><tspan x="478" dy="15">0</tspan><tspan x="478" dy="15">0</tspan><tspan x="478" dy="15">0</tspan><tspan x="478" dy="15">1</tspan><tspan x="478" dy="15">1</tspan><tspan x="478" dy="15">0</tspan><tspan x="478" dy="15">0</tspan><tspan x="478" dy="15">0</tspan><tspan x="478" dy="15">1</tspan><tspan x="478" dy="15">0</tspan><tspan x="478" dy="15">0</tspan><tspan x="478" dy="15">1</tspan></text>
+  <rect width="500" height="4" fill="#B5122A"/>
+  <g fill="url(#drip)"><path d="M438.7,3 C443.7,5.1 443.2,3.3 443.2,6.9 A2.2,2.2 0 0 0 447.6,6.9 C447.6,3.3 447.1,5.1 452.1,3 Z"/><path d="M133.8,3 C138.7,5.2 138.2,3.6 138.2,7.1 A2.2,2.2 0 0 0 142.6,7.1 C142.6,3.6 142.0,5.2 146.9,3 Z"/><path d="M455.1,3 C458.7,5.6 457.7,4.7 457.7,8.2 A2.2,2.2 0 0 0 462.1,8.2 C462.1,4.7 461.1,5.6 464.8,3 Z"/><path d="M144.2,3 C149.0,5.6 148.4,4.7 148.4,8.2 A2.2,2.2 0 0 0 152.8,8.2 C152.8,4.7 152.2,5.6 157.0,3 Z"/><path d="M128.1,3 C132.4,7.0 131.6,8.8 131.6,12.3 A2.2,2.2 0 0 0 136.0,12.3 C136.0,8.8 135.3,7.0 139.6,3 Z"/><path d="M387.8,3 C391.8,6.1 390.9,6.2 390.9,9.7 A2.2,2.2 0 0 0 395.3,9.7 C395.3,6.2 394.4,6.1 398.4,3 Z"/><path d="M166.9,3 C171.0,6.6 170.2,7.4 170.2,11.0 A2.2,2.2 0 0 0 174.6,11.0 C174.6,7.4 173.7,6.6 177.8,3 Z"/></g>
+</g>
+<rect x=".5" y=".5" width="499" height="289" rx="8" fill="none" stroke="#38252E"/>
+<svg x="26" y="37" width="27.0" height="27" viewBox="0 0 32 32"><defs><linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF3048"/><stop offset="0.55" stop-color="#B5122A"/><stop offset="1" stop-color="#6E0B19"/></linearGradient></defs>
+<path d="M16 2l5 14-5 14-5-14z" fill="url(#r)"/>
+<path d="M16 7l2.2 9-2.2 9-2.2-9z" fill="#050507"/>
+</svg>
+<text x="56" y="58" font-family="'Helvetica Neue','Arial Black',Arial,sans-serif" font-weight="900" font-size="25" letter-spacing=".5" fill="url(#metal)">hardened-rsa</text>
+<text x="30" y="86" font-family="'Helvetica Neue','Arial Black',Arial,sans-serif" font-weight="700" font-size="13" letter-spacing=".4" fill="#E21D35">Published on npm</text>
+<text y="118" font-family="'Helvetica Neue','Arial Black',Arial,sans-serif" font-size="15" fill="#B8B6BE"><tspan x="30" dy="0">RSA-4096 + AES-256-GCM hybrid encryption for Node with</tspan><tspan x="30" dy="22">safe defaults and zero dependencies. Seal and open a</tspan><tspan x="30" dy="22">message in one call; change a single byte and decryption</tspan><tspan x="30" dy="22">refuses it.</tspan></text>
+<rect x="30" y="240" width="100.0" height="26" rx="3" fill="#1A0D11" stroke="#8F1628" stroke-width="1"/><text x="80.0" y="257.5" text-anchor="middle" font-family="'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#F2F2F4">JavaScript</text><rect x="138.0" y="240" width="84.4" height="26" rx="3" fill="#1A0D11" stroke="#8F1628" stroke-width="1"/><text x="180.2" y="257.5" text-anchor="middle" font-family="'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#F2F2F4">RSA-4096</text><rect x="230.4" y="240" width="76.6" height="26" rx="3" fill="#1A0D11" stroke="#8F1628" stroke-width="1"/><text x="268.7" y="257.5" text-anchor="middle" font-family="'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#F2F2F4">AES-GCM</text><rect x="315.0" y="240" width="45.4" height="26" rx="3" fill="#1A0D11" stroke="#8F1628" stroke-width="1"/><text x="337.7" y="257.5" text-anchor="middle" font-family="'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#F2F2F4">npm</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="290" viewBox="0 0 500 290" role="img" aria-label="CIPAM IPR Translator, Top committer, live in production: Translates IP-rights training material into six Indian languages for CIPAM. Parses DOCX, PDF and scanned flyers, translates under glossary rules, then sends every sentence through bilingual review before export.">
+<defs><linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FFFFFF"/><stop offset=".46" stop-color="#E9E6EC"/>
+  <stop offset=".54" stop-color="#ABA6B0"/><stop offset="1" stop-color="#F2F0F4"/></linearGradient><linearGradient id="drip" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#6E0B19"/><stop offset="1" stop-color="#B5122A"/></linearGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#140A0E"/><stop offset=".45" stop-color="#0B0B0F"/></linearGradient>
+  <clipPath id="c"><rect width="500" height="290" rx="8"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="500" height="290" fill="url(#bg)"/>
+  <text y="44" font-family="'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#B5122A" opacity=".16" text-anchor="middle"><tspan x="478" dy="0">1</tspan><tspan x="478" dy="15">0</tspan><tspan x="478" dy="15">0</tspan><tspan x="478" dy="15">1</tspan><tspan x="478" dy="15">0</tspan><tspan x="478" dy="15">1</tspan><tspan x="478" dy="15">0</tspan><tspan x="478" dy="15">1</tspan><tspan x="478" dy="15">1</tspan><tspan x="478" dy="15">1</tspan><tspan x="478" dy="15">1</tspan><tspan x="478" dy="15">1</tspan><tspan x="478" dy="15">0</tspan><tspan x="478" dy="15">0</tspan></text>
+  <rect width="500" height="4" fill="#B5122A"/>
+  <g fill="url(#drip)"><path d="M187.8,3 C190.8,10.1 189.6,17.4 189.6,21.0 A2.2,2.2 0 0 0 194.0,21.0 C194.0,17.4 192.8,10.1 195.9,3 Z"/><path d="M394.7,3 C397.7,6.6 396.5,7.5 396.5,11.1 A2.2,2.2 0 0 0 400.9,11.1 C400.9,7.5 399.7,6.6 402.8,3 Z"/><path d="M162.8,3 C165.8,5.8 164.7,5.3 164.7,8.8 A2.2,2.2 0 0 0 169.1,8.8 C169.1,5.3 167.9,5.8 170.9,3 Z"/><path d="M126.1,3 C130.9,6.4 130.3,6.9 130.3,10.4 A2.2,2.2 0 0 0 134.7,10.4 C134.7,6.9 134.2,6.4 139.0,3 Z"/><path d="M313.4,3 C318.6,5.2 318.1,3.4 318.1,7.0 A2.2,2.2 0 0 0 322.5,7.0 C322.5,3.4 322.1,5.2 327.3,3 Z"/><path d="M363.7,3 C367.5,5.9 366.5,5.5 366.5,9.0 A2.2,2.2 0 0 0 370.9,9.0 C370.9,5.5 370.0,5.9 373.8,3 Z"/><path d="M212.0,3 C216.3,6.5 215.5,7.1 215.5,10.7 A2.2,2.2 0 0 0 219.9,10.7 C219.9,7.1 219.1,6.5 223.4,3 Z"/></g>
+</g>
+<rect x=".5" y=".5" width="499" height="289" rx="8" fill="none" stroke="#38252E"/>
+<svg x="26" y="37" width="27.0" height="27" viewBox="0 0 32 32"><defs><linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF3048"/><stop offset="0.55" stop-color="#B5122A"/><stop offset="1" stop-color="#6E0B19"/></linearGradient></defs>
+<path d="M16 2l5 14-5 14-5-14z" fill="url(#r)"/>
+<path d="M16 7l2.2 9-2.2 9-2.2-9z" fill="#050507"/>
+</svg>
+<text x="56" y="58" font-family="'Helvetica Neue','Arial Black',Arial,sans-serif" font-weight="900" font-size="25" letter-spacing=".5" fill="url(#metal)">CIPAM IPR Translator</text>
+<text x="30" y="86" font-family="'Helvetica Neue','Arial Black',Arial,sans-serif" font-weight="700" font-size="13" letter-spacing=".4" fill="#E21D35">Top committer, live in production</text>
+<text y="118" font-family="'Helvetica Neue','Arial Black',Arial,sans-serif" font-size="15" fill="#B8B6BE"><tspan x="30" dy="0">Translates IP-rights training material into six Indian</tspan><tspan x="30" dy="22">languages for CIPAM. Parses DOCX, PDF and scanned flyers,</tspan><tspan x="30" dy="22">translates under glossary rules, then sends every sentence</tspan><tspan x="30" dy="22">through bilingual review before export.</tspan></text>
+<rect x="30" y="240" width="61.0" height="26" rx="3" fill="#1A0D11" stroke="#8F1628" stroke-width="1"/><text x="60.5" y="257.5" text-anchor="middle" font-family="'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#F2F2F4">React</text><rect x="99.0" y="240" width="76.6" height="26" rx="3" fill="#1A0D11" stroke="#8F1628" stroke-width="1"/><text x="137.3" y="257.5" text-anchor="middle" font-family="'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#F2F2F4">Express</text><rect x="183.6" y="240" width="68.8" height="26" rx="3" fill="#1A0D11" stroke="#8F1628" stroke-width="1"/><text x="218.0" y="257.5" text-anchor="middle" font-family="'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#F2F2F4">Prisma</text><rect x="260.4" y="240" width="100.0" height="26" rx="3" fill="#1A0D11" stroke="#8F1628" stroke-width="1"/><text x="310.4" y="257.5" text-anchor="middle" font-family="'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#F2F2F4">PostgreSQL</text>
+</svg>

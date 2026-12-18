@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="92" viewBox="0 0 1000 92" role="img" aria-label="Merged Upstream">
+<defs><linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FFFFFF"/><stop offset=".46" stop-color="#E9E6EC"/>
+  <stop offset=".54" stop-color="#ABA6B0"/><stop offset="1" stop-color="#F2F0F4"/></linearGradient><linearGradient id="drip" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#6E0B19"/><stop offset="1" stop-color="#B5122A"/></linearGradient>
+  <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#B5122A" stop-opacity="0"/><stop offset="1" stop-color="#E21D35"/></linearGradient>
+  <linearGradient id="r" x1="1" x2="0"><stop offset="0" stop-color="#B5122A" stop-opacity="0"/><stop offset="1" stop-color="#E21D35"/></linearGradient>
+  <linearGradient id="slash" x1="0" x2="1"><stop offset="0" stop-color="#6E0B19" stop-opacity="0"/><stop offset=".2" stop-color="#B5122A"/><stop offset=".8" stop-color="#B5122A"/><stop offset="1" stop-color="#6E0B19" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="60" y="37.4" width="246.8" height="1.2" fill="url(#l)"/>
+<rect x="693.2" y="37.4" width="246.8" height="1.2" fill="url(#r)"/>
+<path d="M309.8,38 l-5,-5 l-5,5 l5,5z M690.2,38 l5,-5 l5,5 l-5,5z" fill="#E21D35"/>
+<svg x="341" y="19" width="54.0" height="54" viewBox="0 0 32 32"><defs><linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF3048"/><stop offset="0.55" stop-color="#B5122A"/><stop offset="1" stop-color="#6E0B19"/></linearGradient></defs>
+<path d="M16 2l5 14-5 14-5-14z" fill="url(#r)"/>
+<path d="M16 7l2.2 9-2.2 9-2.2-9z" fill="#050507"/>
+</svg>
+<text x="390.8" y="49" font-family="'Helvetica Neue','Arial Black',Arial,sans-serif" font-weight="900" font-size="30" letter-spacing="1.5" fill="url(#metal)" stroke="#B5122A" stroke-width=".6" paint-order="stroke">Merged Upstream</text>
+<path d="M386.8,57 L663.2,56 L659.2,60 L390.8,60.5Z" fill="url(#slash)"/>
+<g fill="url(#drip)"><path d="M458.7,59 C460.7,61.5 459.6,61.7 459.6,64.4 A1.7,1.7 0 0 0 463.0,64.4 C463.0,61.7 462.0,61.5 463.9,59 Z"/><path d="M541.4,59 C543.9,62.6 543.0,64.9 543.0,67.6 A1.7,1.7 0 0 0 546.4,67.6 C546.4,64.9 545.5,62.6 547.9,59 Z"/><path d="M611.1,59 C613.5,62.9 612.6,65.7 612.6,68.4 A1.7,1.7 0 0 0 616.0,68.4 C616.0,65.7 615.0,62.9 617.4,59 Z"/></g>
+</svg>
